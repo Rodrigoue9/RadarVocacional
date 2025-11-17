@@ -1,0 +1,161 @@
+import { Area, Question, CourseMap, Scores } from '../types';
+
+export const QUESTIONS: Question[] = [
+  {
+    text: "No meu tempo livre, eu gosto de...",
+    answers: [
+      { text: "...desmontar coisas e entender como funcionam.", area: Area.TECNOLOGIA },
+      { text: "...organizar eventos e liderar equipes.", area: Area.NEGOCIOS },
+      { text: "...desenhar, escrever ou criar vídeos.", area: Area.CRIATIVA },
+      { text: "...ler sobre diferentes culturas e ajudar pessoas.", area: Area.HUMANAS },
+    ],
+  },
+  {
+    text: "Quando enfrento um problema complexo, minha primeira reação é:",
+    answers: [
+      { text: "Buscar uma solução lógica e passo a passo.", area: Area.TECNOLOGIA },
+      { text: "Pensar em como monetizar a solução.", area: Area.NEGOCIOS },
+      { text: "Imaginar uma solução inovadora e fora da caixa.", area: Area.CRIATIVA },
+      { text: "Analisar as regras e leis que se aplicam.", area: Area.JURIDICA },
+    ],
+  },
+  {
+    text: "O tipo de filme que mais me atrai é:",
+    answers: [
+      { text: "Ficção científica com tecnologias futuristas.", area: Area.TECNOLOGIA },
+      { text: "Documentários sobre grandes empreendedores.", area: Area.NEGOCIOS },
+      { text: "Animações com direção de arte impecável.", area: Area.CRIATIVA },
+      { text: "Dramas históricos ou baseados em fatos reais.", area: Area.HUMANAS },
+    ],
+  },
+  {
+    text: "Em um projeto em grupo, eu geralmente sou a pessoa que:",
+    answers: [
+      { text: "Cuida da parte técnica e das ferramentas.", area: Area.TECNOLOGIA },
+      { text: "Define o plano, distribui tarefas e gerencia o orçamento.", area: Area.NEGOCIOS },
+      { text: "Traz as ideias criativas e cuida da apresentação.", area: Area.CRIATIVA },
+      { text: "Garante que todos estão se comunicando bem e motivados.", area: Area.HUMANAS },
+    ],
+  },
+  {
+    text: "Eu me interesso mais por notícias sobre:",
+    answers: [
+      { text: "Novas tecnologias e cibersegurança.", area: Area.TECNOLOGIA },
+      { text: "Mercado financeiro e estratégias de marketing.", area: Area.NEGOCIOS },
+      { text: "Lançamentos de filmes, música e tendências da moda.", area: Area.CRIATIVA },
+      { text: "Questões sociais, políticas e educacionais.", area: Area.HUMANAS },
+    ],
+  },
+  {
+    text: "Qual destes ambientes de trabalho parece mais atraente?",
+    answers: [
+      { text: "Um laboratório de inovação ou uma startup de tecnologia.", area: Area.TECNOLOGIA },
+      { text: "Um escritório corporativo movimentado em um centro financeiro.", area: Area.NEGOCIOS },
+      { text: "Um estúdio de design, uma agência de publicidade ou uma galeria de arte.", area: Area.CRIATIVA },
+      { text: "Um tribunal, escritório de advocacia ou órgão público.", area: Area.JURIDICA },
+    ],
+  },
+  {
+    text: "Para mim, a justiça é...",
+    answers: [
+      { text: "...um sistema que pode ser otimizado com tecnologia.", area: Area.TECNOLOGIA },
+      { text: "... fundamental para a estabilidade dos negócios.", area: Area.NEGOCIOS },
+      { text: "...uma fonte de inspiração para histórias e arte.", area: Area.CRIATIVA },
+      { text: "...um pilar da sociedade que deve ser estudado e defendido.", area: Area.JURIDICA },
+    ],
+  },
+  {
+    text: "O que mais me motiva é:",
+    answers: [
+      { text: "Resolver quebra-cabeças e criar sistemas eficientes.", area: Area.TECNOLOGIA },
+      { text: "Alcançar metas, otimizar lucros e construir uma marca forte.", area: Area.NEGOCIOS },
+      { text: "Expressar minha visão de mundo e criar algo belo.", area: Area.CRIATIVA },
+      { text: "Entender o comportamento humano e causar um impacto positivo.", area: Area.HUMANAS },
+    ],
+  },
+];
+
+export const COURSES: CourseMap = {
+  [Area.TECNOLOGIA]: [
+    { name: "Ciência da Computação", description: "A base para criar softwares, algoritmos e entender a computação a fundo." },
+    { name: "Engenharia de Software", description: "Foco no processo de construção de sistemas de software robustos e escaláveis." },
+    { name: "Sistema de Informação", description: "Planeje e gerencie a infraestrutura de TI e os sistemas de informação de uma organização." },
+    { name: "Análise e Desenvolvimento de Sistemas (ADS)", description: "Um curso prático para quem quer desenvolver e manter sistemas de informação." },
+    { name: "Arquitetura de Dados", description: "Estruture e gerencie grandes volumes de dados para gerar insights de negócio." },
+    { name: "Blockchain, Criptomoedas e Finanças na Era Digital", description: "Explore a tecnologia por trás das criptomoedas e sua aplicação no mercado financeiro." },
+    { name: "Cibersegurança", description: "Proteja sistemas, redes e dados contra ataques digitais." },
+    { name: "Ciência de Dados", description: "Extraia conhecimento e insights de dados através de técnicas estatísticas e de machine learning." },
+    { name: "Computação em Nuvem", description: "Gerencie e desenvolva aplicações em plataformas de cloud como AWS e Azure." },
+    { name: "Desenvolvimento Mobile", description: "Crie aplicativos para smartphones e tablets nos sistemas Android e iOS." },
+    { name: "Desenvolvimento Web", description: "Construa sites e aplicações web interativas com as tecnologias mais recentes." },
+    { name: "DevOps", description: "Integre as áreas de desenvolvimento de software e operações de TI para otimizar a entrega de aplicações." },
+    { name: "Gestão da Tecnologia da Informação", description: "Lidere equipes e projetos de TI, alinhando a tecnologia aos objetivos do negócio." },
+    { name: "Jogos Digitais", description: "Desenvolva jogos eletrônicos, da concepção e design até a programação e lançamento." },
+    { name: "Redes de Computadores", description: "Projete, instale e administre redes de computadores seguras e eficientes." },
+    { name: "Segurança da Informação", description: "Crie estratégias e políticas para proteger a informação e os dados de uma organização." },
+    { name: "Sistemas para Internet", description: "Foco no desenvolvimento de soluções e serviços específicos para a internet." },
+    { name: "Matemática", description: "Formação de professores para lecionar matemática no ensino fundamental e médio." },
+  ],
+  [Area.NEGOCIOS]: [
+    { name: "Administração", description: "Visão completa sobre gestão de empresas, finanças, marketing e recursos humanos." },
+    { name: "Administração Pública", description: "Gerencie organizações e políticas do setor público visando o bem-estar social." },
+    { name: "Ciências Contábeis", description: "Domine o registro, controle e análise das finanças de empresas e organizações." },
+    { name: "Ciências Econômicas", description: "Analise a produção, distribuição e consumo de bens e serviços na sociedade." },
+    { name: "Comércio Exterior", description: "Gerencie operações de importação e exportação, negociando em um mercado global." },
+    { name: "Empreendedorismo", description: "Desenvolva as habilidades para criar, gerenciar e escalar seu próprio negócio." },
+    { name: "Gestão Comercial", description: "Desenvolva estratégias de vendas e gerencie equipes comerciais para atingir metas." },
+    { name: "Gestão da Produção Industrial", description: "Planeje e controle os processos de produção em indústrias para garantir eficiência e qualidade." },
+    { name: "Gestão da Qualidade", description: "Implemente sistemas e processos para garantir a excelência em produtos e serviços." },
+    { name: "Gestão de Recursos Humanos", description: "Focado na gestão de pessoas, recrutamento, treinamento e desenvolvimento de talentos." },
+    { name: "Gestão Financeira", description: "Especializado em planejamento financeiro, investimentos e controle de caixa." },
+    { name: "Gestão Pública", description: "Atue na administração de órgãos públicos, otimizando recursos e serviços para a sociedade." },
+    { name: "Logística", description: "Planeje e coordene o fluxo de materiais, informações e recursos do ponto de origem ao consumo." },
+    { name: "Marketing", description: "Aprenda a criar estratégias para promover produtos, serviços e marcas." },
+    { name: "Marketing Digital", description: "Utilize canais online como redes sociais, e-mail e buscadores para criar estratégias de marketing." },
+    { name: "Negócios Imobiliários", description: "Atue na compra, venda, locação e avaliação de imóveis, gerenciando transações." },
+    { name: "Processos Gerenciais", description: "Otimize os processos e rotinas de uma empresa para aumentar a eficiência e a produtividade." },
+  ],
+  [Area.CRIATIVA]: [
+    { name: "Artes Visuais", description: "Explore diferentes formas de expressão artística, como pintura, escultura e arte digital." },
+    { name: "Design de Interiores", description: "Planeje e crie espaços internos funcionais, seguros e esteticamente agradáveis." },
+    { name: "Design de Moda", description: "Desde a concepção e desenho de coleções até a gestão do negócio da moda." },
+    { name: "Design Gráfico", description: "Comunicação visual através de imagens, tipografia e elementos gráficos." },
+    { name: "Fotografia", description: "Domine a arte de capturar imagens, da técnica à expressão artística." },
+    { name: "Gastronomia", description: "Aprenda técnicas culinárias, gestão de restaurantes e a ciência por trás dos alimentos." },
+    { name: "Jornalismo", description: "Investigue fatos e produza notícias para diferentes mídias, como TV, rádio e internet." },
+    { name: "Produção Audiovisual", description: "Produza conteúdo para cinema, TV e internet, do roteiro à pós-produção." },
+    { name: "Publicidade e Propaganda", description: "Crie campanhas criativas para conectar marcas e consumidores." },
+  ],
+  [Area.HUMANAS]: [
+    { name: "Coaching e Desenvolvimento Humano", description: "Utilize ferramentas de coaching para promover o desenvolvimento pessoal e profissional." },
+    { name: "Educação Especial", description: "Atue na inclusão e desenvolvimento de pessoas com necessidades educacionais especiais." },
+    { name: "Educação Física (Bacharelado)", description: "Promova a saúde e o bem-estar através da atividade física em academias, clubes e empresas." },
+    { name: "Educação Física (Licenciatura)", description: "Formação de professores para lecionar educação física na educação básica." },
+    { name: "Filosofia", description: "Reflexão crítica sobre questões fundamentais da existência, conhecimento e valores." },
+    { name: "Geografia", description: "Estude a superfície terrestre, suas paisagens e a relação entre o ser humano e o meio ambiente." },
+    { name: "História", description: "Investigue e interprete os acontecimentos do passado para entender o presente." },
+    { name: "Letras – Português", description: "Estudo aprofundado da língua portuguesa, sua literatura e manifestações culturais." },
+    { name: "Letras – Português e Espanhol", description: "Formação bilíngue para atuar como professor, tradutor ou revisor." },
+    { name: "Letras – Português e Inglês", description: "Formação bilíngue para atuar nos mercados de educação, tradução e editorial." },
+    { name: "Pedagogia", description: "Formação de educadores para atuar em escolas, empresas e outros contextos de aprendizagem." },
+    { name: "Relações Internacionais", description: "Analise as relações entre países, culturas e organizações em um cenário global." },
+    { name: "Sociologia", description: "Analise a estrutura, os fenômenos e as relações sociais nas sociedades contemporâneas." },
+    { name: "Teologia", description: "Estude as religiões, suas doutrinas, textos sagrados e seu impacto na sociedade." },
+  ],
+  [Area.JURIDICA]: [
+    { name: "Criminologia", description: "Estude as causas, consequências e manifestações do crime na sociedade." },
+    { name: "Investigação e Perícia Criminal", description: "Aprenda técnicas científicas para coletar e analisar vestígios em cenas de crime." },
+    { name: "Mediação", description: "Atue como um facilitador neutro na resolução de conflitos entre pessoas ou organizações." },
+    { name: "Segurança Pública", description: "Planeje e gerencie ações para garantir a segurança e o bem-estar da população." },
+    { name: "Serviços Jurídicos, Cartorários e Notariais", description: "Atue no suporte administrativo em cartórios, escritórios e departamentos jurídicos." },
+    { name: "Gestão de Segurança Privada", description: "Planeje e gerencie operações de segurança em empresas e condomínios." },
+  ],
+};
+
+export const INITIAL_SCORES: Scores = {
+  [Area.TECNOLOGIA]: 0,
+  [Area.NEGOCIOS]: 0,
+  [Area.CRIATIVA]: 0,
+  [Area.HUMANAS]: 0,
+  [Area.JURIDICA]: 0,
+};

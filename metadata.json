@@ -1,0 +1,5 @@
+{
+  "name": "Radar Vocacional",
+  "description": "An interactive quiz to help users discover their vocational profile and receive personalized course recommendations. The app guides users through a series of questions, captures their contact information, and presents a tailored result.",
+  "requestFramePermissions": []
+}
